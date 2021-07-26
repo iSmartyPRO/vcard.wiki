@@ -13,5 +13,10 @@
 
 
 ## How to install
+Clone project by
+`
+git clone https://github.com/iSmartyPRO/vcard.git vcard.amcham.kg
+`
+
 
 ## Recommendations
