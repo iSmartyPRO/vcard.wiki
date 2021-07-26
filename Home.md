@@ -16,7 +16,7 @@
 Clone project by
 
 `
-git clone https://github.com/iSmartyPRO/vcard.git vcard.amcham.kg
+git clone https://github.com/iSmartyPRO/vcard.git vcard.example.com
 `
 
 
