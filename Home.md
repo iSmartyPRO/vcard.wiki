@@ -45,4 +45,14 @@ Create user and assign to MongoDB Database
 db.createUser({user: 'vcard-user', pwd: 'YourPasswordIsHere', roles: [{role: "readWrite", db:"vcard"}]})
 `
 
+### Create Active Directory with powershell
+
+`
+Import-Module ActiveDirectory
+New-ADUser -Name "vCard User" -GivenName "vCard" -Surname "User" -SamAccountName "vcard.user" -UserPrincipalName "vcard-user@example.com" -Path "CN=Users,DC=example,DC=com" -AccountPassword(ConvertTo-SecureString "YourPasswordIsHere" -AsPlainText -Force) -Enabled $true
+`
+
+
+
+
 ## Recommendations
