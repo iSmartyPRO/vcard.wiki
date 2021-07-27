@@ -28,15 +28,19 @@ Enter to the project folder
 
 ### Create database in MongoDB
 Connect to mongodb with auth
+
 `mongosh --port 27017 -u "mongoadmin" -p`
 
 Create database and collection
+
 `
 use vcard
 db.ADUser.insertOne({'test':'ok'})
 db.ADUser.deleteMany({})
 `
+
 Create user and assign to MongoDB Database
+
 `
 db.createUser({user: 'vcard-user', pwd: 'YourPasswordIsHere', roles: [{role: "readWrite", db:"vcard"}]})
 `
